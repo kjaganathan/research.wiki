@@ -1,0 +1,1 @@
+Welcome to my interview preparation application. Goal is to get remote job in USA or UK. Whatever it will take I will do it.
